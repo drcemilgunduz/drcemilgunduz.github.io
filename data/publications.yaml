@@ -252,6 +252,24 @@
   themes: []
   featured: false
   abstract: Examines the Niksar Çamiçi Plateau as a developing highland (yayla) tourism centre in the Central Black Sea region.
+- slug: mesleki-egitimde-kalite-odakli-donusum
+  title: 'Mesleki eğitimde kalite odaklı dönüşüm: müfredat reformları, dijitalleşme ve sektörel işbirlikleri'
+  authors:
+  - Cemil Gündüz
+  - Hanifi Karaçınar
+  - Reşid Çiğdem
+  - Zeynep Denk Orak
+  year: 2025
+  journal: Anadolu Üniversitesi Mesleki Eğitim ve Uygulama Dergisi
+  volume: 4
+  issue: 2
+  pages: 106-130
+  doi: 10.70756/anameud.1649717
+  category: national-journal
+  themes:
+  - ai-digital-tourism
+  featured: false
+  abstract: Examines quality-oriented curriculum reform, digitalisation and university-sector collaboration in vocational education, drawing on reports from a vocational education workshop organised by Niksar Vocational School.
 - slug: ethical-challenges-ai-knowledge-management-tourism
   title: Ethical Challenges in Using Artificial Intelligence in Knowledge Management Considering In Tourism Sector
   authors:
@@ -280,3 +298,15 @@
   - ai-digital-tourism
   featured: true
   abstract: Surveys current uses of artificial intelligence technologies in tourism, illustrated with practical application examples.
+- slug: rehearse-before-you-travel-ai-assisted-travel-rehearsal
+  title: 'Rehearse Before You Travel: A Conceptual Model of AI-Assisted Travel Rehearsal and the Self-Fading AI Hypothesis'
+  authors:
+  - Cemil Gündüz
+  year: 2026
+  repository: SocArXiv
+  doi: 10.31235/osf.io/5ygpc
+  category: preprint
+  themes:
+  - ai-digital-tourism
+  featured: true
+  abstract: Proposes a conceptual model of AI-assisted travel rehearsal and the self-fading AI hypothesis; identified on the website as a preprint that has not undergone peer review.
