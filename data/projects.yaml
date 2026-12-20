@@ -45,17 +45,19 @@
   featured: true
   description: Supported research at the University of Turin comparing halal tourism competitive strategies in Turkey and Italy, examining how Muslim traveller preferences are shaping the European tourism market. This fellowship led to several subsequent co-authored publications.
 - slug: turizmde-gelecege-yolculuk
-  title: 'Turizmde Geleceğe Yolculuk: Kariyer, Kültürel Miras ve Dijital Dönüşüm'
-  role: Danışman (Advisor)
-  funder: Diğer kamu kuruluşları (Yükseköğretim Kurumları hariç)
+  title: 'Yerelden Küresele: Kültürel Miras, Turizm ve Dijitalleşme Ekseninde Yeni Kariyer Ufukları'
+  role: Project Leader (Yürütücü)
+  funder: Ministry of Youth and Sports (ÜNİDES, 4th Call)
   status: completed
-  start_date: '2025-03-15'
-  end_date: '2025-06-15'
+  start_date: '2025'
+  end_date: '2025'
   scope: national
+  budget_tl: 50000
   themes:
   - ai-digital-tourism
   featured: false
-  description: An advisory role on a project exploring the future of tourism through the lenses of career development, cultural heritage and digital transformation.
+  also_referred_to_as: Turizmde Geleceğe Yolculuk
+  description: A ÜNİDES-supported project focused on cultural heritage, tourism, digitalisation and new career opportunities, including a public conference at Niksar Vocational School.
 - slug: bilimsel-sanatsal-etkinlikler-destek-projesi
   title: Bilimsel ve Sanatsal Etkinliklere Katılımı Destekleme Programı Projesi
   role: Yürütücü (Principal Investigator)
@@ -95,19 +97,6 @@
   - gastronomy-tourism
   featured: true
   description: A ÜNİDES-supported project connecting Niksar's culinary heritage with applied vocational training and student learning through local food workshops and sector visits.
-- slug: yerelden-kuresele-kulturel-miras-turizm-dijitallesme
-  title: 'Yerelden Küresele: Kültürel Miras, Turizm ve Dijitalleşme Ekseninde Yeni Kariyer Ufukları'
-  role: Project Leader (Yürütücü)
-  funder: Ministry of Youth and Sports (ÜNİDES)
-  status: completed
-  start_date: '2025'
-  end_date: '2025'
-  scope: national
-  budget_tl: 50000
-  themes:
-  - ai-digital-tourism
-  featured: false
-  description: A ÜNİDES-supported project focused on cultural heritage, tourism, digitalisation and new career opportunities, including a public conference at Niksar Vocational School.
 - slug: danismendli-lezzet-rotasi
   title: 'Danişmendli Lezzet Rotası: Kuşaklardan Gençlere Mutfak Mirası ve Girişim Atölyeleri'
   role: Academic Advisor
