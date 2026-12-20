@@ -493,3 +493,20 @@ h1.page-title {
   border-color: var(--accent);
   color: #fff;
 }
+
+
+/* ---------- Keyboard accessibility ---------- */
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  padding: 10px 14px;
+  background: var(--ink);
+  color: #fff;
+  transform: translateY(-150%);
+  border-radius: 2px;
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
