@@ -34,7 +34,7 @@ Key facts:
 
 ## Data
 
-- [AI Destination Visibility Gap dataset](https://doi.org/10.5281/zenodo.22691411): LLM-generated destination visibility and tourism performance data for Türkiye (Zenodo)
+- [AI Destination Visibility Gap supplementary raw LLM outputs](https://doi.org/10.5281/zenodo.22691412): 108 model-response observations covering 27 provinces, three LLMs and four information-seeking frames; this is a supplementary raw-output dataset, not a complete tourism-performance database (Zenodo, v1, 10 September 2026)
 
 ## Profiles
 
