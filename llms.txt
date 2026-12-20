@@ -1,0 +1,46 @@
+# Cemil Gündüz
+
+> Cemil Gündüz (Doç. Dr. / Assoc. Prof. Dr.) is an Associate Professor of Tourism at Tokat Gaziosmanpaşa University, Niksar Vocational School, Türkiye, where he is Head of the Department of Hotel, Restaurant and Catering Services. His research examines how generative AI and large language models make cultural heritage and tourism destinations visible and how accurately they represent them, alongside wider work on artificial intelligence, digital transformation and sustainability in tourism.
+
+Key facts:
+
+- Full name: Cemil Gündüz (also written Cemil Gunduz). ORCID: 0000-0002-0222-2497
+- Position: Associate Professor (Doçent) since December 2024, Tokat Gaziosmanpaşa University, Niksar, Tokat, Türkiye
+- Education: PhD in Tourism Management, Muğla Sıtkı Koçman University (2019); postdoctoral fellow, University of Turin, Italy (2022–2023, TÜBİTAK 2219)
+- Current research programme: HerAI-VFV, "Heritage in the Generative AI Era: Visibility, Fidelity and Value", including the AI Destination Visibility Gap and the fidelity of LLMs to the Outstanding Universal Value of UNESCO World Heritage sites in Türkiye
+- Networks: COST Actions CA24125 (CRICULT) and CA24113 (Go2CHANGE)
+- Award: Best Paper Award, 6th Turin Islamic Economic Forum (2023)
+- Languages: Turkish (native), English, Italian
+- Contact: cemil.gunduz@gop.edu.tr
+
+## Main pages
+
+- [Home](https://drcemilgunduz.github.io/): profile, research focus and selected publications
+- [Research themes](https://drcemilgunduz.github.io/research/): AI and digital transformation in tourism, sustainable tourism, gastronomy tourism, geotourism, halal tourism (doctoral background)
+- [Publications](https://drcemilgunduz.github.io/publications/): journal articles, conference papers and preprints
+- [Books](https://drcemilgunduz.github.io/books/): authored and edited books, book chapters
+- [Projects](https://drcemilgunduz.github.io/projects/): HerAI-VFV, COST Actions, TÜBİTAK 2219 fellowship
+- [Academic CV](https://drcemilgunduz.github.io/cv/)
+- [International experience](https://drcemilgunduz.github.io/international-experience/)
+- [Research collaboration](https://drcemilgunduz.github.io/collaboration/)
+
+## Selected publications
+
+- [Tourism, inflation and low-income communities in Turkey: impacts on domestic travel behaviour and local resilience](https://drcemilgunduz.github.io/publications/tourism-inflation-low-income-communities-turkey/) (2025), Journal of Enterprising Communities. DOI 10.1108/JEC-05-2025-0141
+- [Culinary tourism: exploring cultural diplomacy through gastronomy festivals in Turkey and Italy](https://drcemilgunduz.github.io/publications/culinary-tourism-cultural-diplomacy-gastronomy-festivals/) (2024), British Food Journal. DOI 10.1108/BFJ-11-2023-0965
+- [Navigating change: the influence of COVID-19 on knowledge-sharing dynamics in family firms](https://drcemilgunduz.github.io/publications/navigating-change-covid19-knowledge-sharing-family-firms/) (2024), Journal of Knowledge Management. DOI 10.1108/JKM-09-2023-0815
+- [Rehearse Before You Travel: A Conceptual Model of AI-Assisted Travel Rehearsal and the Self-Fading AI Hypothesis](https://drcemilgunduz.github.io/publications/rehearse-before-you-travel-ai-assisted-travel-rehearsal/) (2026), SocArXiv preprint. DOI 10.31235/osf.io/5ygpc
+- [Customised Holiday Experiences through Artificial Intelligence: Case Studies from the Aviation and Hospitality Sectors](https://drcemilgunduz.github.io/publications/customised-holiday-experiences-artificial-intelligence/) (2023), Journal of Aviation
+
+## Data
+
+- [AI Destination Visibility Gap dataset](https://doi.org/10.5281/zenodo.22691411): LLM-generated destination visibility and tourism performance data for Türkiye (Zenodo)
+
+## Profiles
+
+- [ORCID](https://orcid.org/0000-0002-0222-2497)
+- [Google Scholar](https://scholar.google.com.tr/citations?user=xrP-4kcAAAAJ&hl=tr)
+- [OpenAlex](https://openalex.org/A5073106961)
+- [ResearchGate](https://www.researchgate.net/profile/Cemil-Guenduez/research)
+- [LinkedIn](https://www.linkedin.com/in/drcemilgunduz/)
+- [YouTube (non-commercial teaching videos)](https://www.youtube.com/@drcemilgunduz)
