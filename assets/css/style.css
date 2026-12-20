@@ -736,3 +736,74 @@ h1.page-title {
   .hero-monogram, .theme-card, .pub-item { transition: transform .25s ease, box-shadow .25s ease; }
   .theme-card:hover { transform: translateX(4px); }
 }
+
+/* Homepage art direction: authentic portrait, editorial hero */
+.hero {
+  position: relative; isolation: isolate;
+  display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(280px, .82fr);
+  align-items: center; column-gap: clamp(28px, 5vw, 70px); row-gap: 0;
+  margin-top: 30px; padding: clamp(42px, 6vw, 72px); overflow: hidden;
+  background: radial-gradient(ellipse at 88% 15%, rgba(167,123,69,.22), transparent 35%), linear-gradient(120deg, #102137 0%, #1c3450 100%);
+  border: 1px solid rgba(167,123,69,.35); box-shadow: 0 24px 60px rgba(20,36,58,.16);
+}
+.hero::before {
+  content: ""; position: absolute; z-index: -1; width: 430px; height: 430px;
+  right: -170px; top: -235px; border: 1px solid rgba(221,190,145,.28); border-radius: 50%;
+  box-shadow: 0 0 0 35px rgba(221,190,145,.035), 0 0 0 70px rgba(221,190,145,.025);
+}
+.hero::after {
+  position: absolute; left: clamp(42px, 6vw, 72px); bottom: 35px; width: 58px; margin: 0;
+  background: linear-gradient(90deg, #c59a62, #e4cfad);
+}
+.hero-top { display: contents; }
+.hero-top > div:last-child { grid-column: 1; grid-row: 1; }
+.hero-monogram {
+  grid-column: 2; grid-row: 1 / span 2; justify-self: end;
+  width: min(100%, 330px); height: 390px; border-radius: 3px;
+  border: 5px solid rgba(226,207,176,.8); background: #d8d0c4;
+  box-shadow: 0 22px 50px rgba(0,0,0,.28);
+}
+.hero-monogram img { width: 100%; height: 100%; object-fit: cover; object-position: center 28%; }
+.hero .eyebrow { color: #d8b27e; }
+.hero h1.hero-name { color: #fffdf8; font-size: clamp(42px, 5.6vw, 68px); }
+.hero .hero-role { color: #e1c49c; font-size: 20px; }
+.hero .hero-inst { color: rgba(255,253,248,.72); }
+.hero-statement {
+  grid-column: 1; grid-row: 2; align-self: start; margin: 28px 0 0; padding: 0 0 0 20px;
+  background: transparent; border-left: 2px solid #c59a62; box-shadow: none;
+  color: rgba(255,253,248,.88); font-size: clamp(18px, 2vw, 22px);
+}
+.hero-actions { grid-column: 1; grid-row: 3; display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.hero-action {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 46px;
+  padding: 11px 19px; border: 1px solid rgba(255,253,248,.62); color: #fffdf8;
+  font-size: 13px; font-weight: 600; letter-spacing: .025em;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+.hero-action.primary { color: #17283d; background: linear-gradient(135deg, #d9b47f, #b8894d); border-color: #c69a62; }
+.hero-action:hover { text-decoration: none; border-color: #e1c49c; transform: translateY(-2px); }
+.hero-action:not(.primary):hover { background: rgba(255,255,255,.08); color: #fff; }
+#research .theme-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+#research .theme-item {
+  min-height: 82px; padding: 18px 20px; border: 1px solid var(--line);
+  background: rgba(255,253,248,.72); align-items: center;
+  transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+#research .theme-item:hover { border-color: rgba(167,123,69,.65); transform: translateY(-2px); box-shadow: 0 10px 24px rgba(20,36,58,.06); }
+#research .theme-item a { font-size: 17px; }
+@media (max-width: 760px) {
+  .hero { grid-template-columns: minmax(0, 1fr) minmax(150px, .72fr); padding: 34px 28px 46px; gap: 0 22px; }
+  .hero-monogram { width: 100%; height: 285px; }
+  .hero-statement { margin-top: 22px; }
+  .hero::after { left: 28px; bottom: 22px; }
+}
+@media (max-width: 560px) {
+  .hero { grid-template-columns: 1fr; margin-top: 14px; padding: 28px 23px 42px; }
+  .hero-top { display: contents; }
+  .hero-monogram { grid-column: 1; grid-row: 1; justify-self: start; width: 100%; height: 270px; margin-bottom: 25px; }
+  .hero-top > div:last-child { grid-column: 1; grid-row: 2; }
+  .hero-statement { grid-column: 1; grid-row: 3; }
+  .hero-actions { grid-column: 1; grid-row: 4; }
+  #research .theme-list { grid-template-columns: 1fr; }
+  .hero::after { left: 23px; bottom: 18px; }
+}
