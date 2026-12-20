@@ -807,3 +807,31 @@ h1.page-title {
   #research .theme-list { grid-template-columns: 1fr; }
   .hero::after { left: 23px; bottom: 18px; }
 }
+
+/* Contrast correction for dark feature panels */
+.collab-box {
+  background: #172b43;
+  border-color: rgba(197,154,98,.58);
+  box-shadow: 0 18px 42px rgba(16,33,55,.12);
+}
+.collab-box p,
+.collab-box .theme-category {
+  color: #f3eee5;
+}
+.collab-box h3,
+.collab-box h2 {
+  color: #fffaf1 !important;
+}
+.collab-box a,
+.collab-box .collab-cta {
+  color: #f0c98f;
+  border-bottom-color: #d9b47f;
+}
+.collab-box a:hover,
+.collab-box .collab-cta:hover {
+  color: #fff;
+  border-bottom-color: #fff;
+}
+.collab-box p[style*="font-size:14px"] a {
+  color: #f0c98f;
+}
