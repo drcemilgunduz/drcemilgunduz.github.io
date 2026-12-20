@@ -8,7 +8,7 @@ Key facts:
 - Position: Associate Professor (Doçent) since December 2024, Tokat Gaziosmanpaşa University, Niksar, Tokat, Türkiye
 - Education: PhD in Tourism Management, Muğla Sıtkı Koçman University (2019); postdoctoral fellow, University of Turin, Italy (2022–2023, TÜBİTAK 2219)
 - Current research programme: HerAI-VFV, "Heritage in the Generative AI Era: Visibility, Fidelity and Value", including the AI Destination Visibility Gap and the fidelity of LLMs to the Outstanding Universal Value of UNESCO World Heritage sites in Türkiye
-- Networks: COST Actions CA24125 (CRICULT) and CA24113 (Go2CHANGE)
+- Networks: COST Actions CA24125 (CRICULT) and CA24113 (Go2CHANGE); Senior Trainer in the SHIFT international youth-work training course (2026)
 - Award: Best Paper Award, 6th Turin Islamic Economic Forum (2023)
 - Languages: Turkish (native), English, Italian
 - Contact: cemil.gunduz@gop.edu.tr
@@ -19,14 +19,16 @@ Key facts:
 - [Research themes](https://drcemilgunduz.github.io/research/): AI and digital transformation in tourism, sustainable tourism, gastronomy tourism, geotourism, halal tourism (doctoral background)
 - [Publications](https://drcemilgunduz.github.io/publications/): journal articles, conference papers and preprints
 - [Books](https://drcemilgunduz.github.io/books/): authored and edited books, book chapters
-- [Projects](https://drcemilgunduz.github.io/projects/): HerAI-VFV, COST Actions, TÜBİTAK 2219 fellowship
+- [Projects and programmes](https://drcemilgunduz.github.io/projects/): HerAI-VFV, COST Actions CRICULT and Go2CHANGE, TÜBİTAK 2219, ÜNİDES projects, and international training activities
 - [Academic CV](https://drcemilgunduz.github.io/cv/)
 - [International experience](https://drcemilgunduz.github.io/international-experience/)
 - [Research collaboration](https://drcemilgunduz.github.io/collaboration/)
+- [Institutional academic profile (UNIS)](https://unis.gop.edu.tr/akademisyen/cemil.gunduz/lang%3Den): official university profile and academic activity record
 
 ## Selected publications
 
 - [Tourism, inflation and low-income communities in Turkey: impacts on domestic travel behaviour and local resilience](https://drcemilgunduz.github.io/publications/tourism-inflation-low-income-communities-turkey/) (2025), Journal of Enterprising Communities. DOI 10.1108/JEC-05-2025-0141
+- [Etkinlik turizmi kapsamında motosiklet festivallerinin iç turizm, destinasyon imajı ve bölgesel kalkınmaya etkileri: Niksar örneği](https://drcemilgunduz.github.io/publications/etkinlik-turizmi-motosiklet-festivalleri-niksar/) (2025), 25. Ulusal Turizm Kongresi, pp. 649–660
 - [Culinary tourism: exploring cultural diplomacy through gastronomy festivals in Turkey and Italy](https://drcemilgunduz.github.io/publications/culinary-tourism-cultural-diplomacy-gastronomy-festivals/) (2024), British Food Journal. DOI 10.1108/BFJ-11-2023-0965
 - [Navigating change: the influence of COVID-19 on knowledge-sharing dynamics in family firms](https://drcemilgunduz.github.io/publications/navigating-change-covid19-knowledge-sharing-family-firms/) (2024), Journal of Knowledge Management. DOI 10.1108/JKM-09-2023-0815
 - [Rehearse Before You Travel: A Conceptual Model of AI-Assisted Travel Rehearsal and the Self-Fading AI Hypothesis](https://drcemilgunduz.github.io/publications/rehearse-before-you-travel-ai-assisted-travel-rehearsal/) (2026), SocArXiv preprint. DOI 10.31235/osf.io/5ygpc
