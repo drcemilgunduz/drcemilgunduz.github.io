@@ -1,3 +1,24 @@
+- slug: herai-vfv-heritage-generative-ai
+  title: 'HerAI-VFV — Heritage in the Generative AI Era: Visibility, Fidelity and Value'
+  role: Principal Researcher
+  status: ongoing
+  start_date: '2026'
+  themes:
+  - ai-digital-tourism
+  featured: true
+  description: An independent academic research programme examining how generative AI and large language models make cultural, natural and gastronomic heritage and tourism destinations visible, how accurately they represent them, and what this means for tourism value.
+- slug: go2change-cost-ca24113
+  title: 'COST-CA24113 — Global Network on Culture Heritage Conservation Under Climate Change (Go2CHANGE)'
+  role: Member, Working Group 5 (WG5 — Urban Living Lab Heritage Cities)
+  role_start_date: '2026'
+  funder: COST (European Cooperation in Science and Technology)
+  status: ongoing
+  start_date: '2025-09-22'
+  end_date: '2029-09-21'
+  scope: international
+  themes: []
+  featured: true
+  description: A COST Action addressing cultural heritage conservation under climate change. Cemil Gündüz is a member of Working Group 5 (Urban Living Lab Heritage Cities); Niksar is proposed as a potential case study.
 - slug: cricult-cost-ca24125
   title: 'COST-CA24125 — Cultural Heritage in Crisis: Transdisciplinary Assessment of Legal and Regulatory Frameworks (CRICULT)'
   role: Researcher
